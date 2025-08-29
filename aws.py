@@ -1,0 +1,3 @@
+aws_access_key_id=AKIAZQ3DR4SQJZTISKWO
+
+aws_secret_access_key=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
